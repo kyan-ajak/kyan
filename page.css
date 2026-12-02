@@ -1,0 +1,52 @@
+body {
+    background-color: var(--primary-color);
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+
+
+}
+
+.kotak-pertama {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    display: grid;
+}
+
+:root {
+    --primary-color: rgb(55, 0, 255);
+    --secondary-color: rgb(255, 254, 254);
+    --hover-color: rgb(52, 52, 52);
+    --font-family: Arial, sans-serif;
+    --formline-border-color: rgb(225, 225, 233);
+}
+
+.formline {
+    display: grid;
+    grid-row: inherit;
+    align-items: center;
+    margin-bottom: 10px;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    
+}
+
+input[type="text"],
+input[type="email"] {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    font-family: var(--font-family);
+}
+
+label {
+    margin-right: 10px;
+    font-family: var(--font-family);
+    color: var(--secondary-color);
+}
+
+html { scroll-behavior: smooth; }
